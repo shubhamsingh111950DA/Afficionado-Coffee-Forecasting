@@ -1,0 +1,13 @@
+store_location,model,MAE,RMSE,MAPE_%,Accuracy_%,Peak_Error_%
+Astoria,Naive,254.31,324.76,13.24,86.76,25.4
+Astoria,Moving Average (7D),253.54,324.03,13.2,86.8,25.34
+Astoria,Exponential Smoothing,278.71,329.69,16.41,83.59,11.17
+Astoria,Gradient Boosting,228.08,282.49,12.96,87.04,15.49
+Hell's Kitchen,Naive,539.17,612.47,26.68,73.32,41.44
+Hell's Kitchen,Moving Average (7D),485.85,563.27,23.89,76.11,38.99
+Hell's Kitchen,Exponential Smoothing,479.67,559.14,23.59,76.41,38.77
+Hell's Kitchen,Gradient Boosting,276.84,337.82,13.76,86.24,22.46
+Lower Manhattan,Naive,257.31,324.79,13.48,86.52,25.77
+Lower Manhattan,Moving Average (7D),228.93,286.69,12.58,87.42,21.21
+Lower Manhattan,Exponential Smoothing,216.95,277.71,11.94,88.06,20.23
+Lower Manhattan,Gradient Boosting,200.4,267.79,11.23,88.77,13.63
